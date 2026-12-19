@@ -1,3 +1,6 @@
+> 欢迎使用 https://github.com/Qi-Zhan/markc 来获得更好的体验！！！
+
+
 # jyyslide-md
 
 本项目是对 [zweix123](https://github.com/zweix123/jyyslide-md) 仓库的 fork.
